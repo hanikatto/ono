@@ -93,7 +93,7 @@ function App() {
   // --- Load random words for main task ---
   useEffect(() => {
     if (stage === "main") {
-      axios.get("http://localhost:4000/api/words").then((res) => {
+      axios.get("https://ono-backend.onrender.com/api/words").then((res) => {
         setMainWords(res.data.words);
         setCurrentIndex(0);
       });
@@ -145,7 +145,7 @@ function App() {
       };
 
       console.log("📤 Sending data to Apps Script:", payload);
-      const res = await axios.post("http://localhost:4000/api/save", payload);
+      const res = await axios.post("https://ono-backend.onrender.com/api/save", payload);
       console.log("📩 Response from Apps Script:", res.data);
       setLoading(false);
       setStage("done");
