@@ -1,0 +1,54 @@
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+body {
+  width: 80%;
+  max-width: 3000px;
+  margin: auto;
+}
+.lang-toggle {
+  font-size: 14px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  z-index: 1000;
+}
+.lang-toggle:hover {
+  background-color: #2980b9;
+}
+.consent-paragraph {
+  height: 50vh;
+  overflow-y: scroll;
+  border: solid black 1px;
+  border-radius: 15px;
+  padding: 18px;
+}
+.consent-paragraph h3, 
+.consent-paragraph h4, 
+.consent-paragraph p {
+  text-align: left;
+  font-family: 'Times New Roman', Times, serif;
+}
+.consent-paragraph h3 {
+  margin-top: 0;
+}
+.consent-paragraph i {
+  margin-bottom: 30px;
+  display: block;
+  font-family: 'Times New Roman', Times, serif;
+}
+.consent-paragraph h4 {
+  margin-bottom: 4px;
+}
+.consent-paragraph p {
+  margin-top: 4px;
+  font-size: small;
+}
